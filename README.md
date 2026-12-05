@@ -60,9 +60,9 @@ python -m http.server 8000
 
 ## GitHub Pages 배포
 
-1. 파일을 GitHub 저장소의 게시할 브랜치에 푸시합니다.
-2. 저장소의 **Settings → Pages**에서 **Deploy from a branch**를 선택합니다.
-3. 브랜치(예를 들어 `main`)와 폴더 `/(root)`를 지정하고 저장합니다.
+1. 저장소의 **Settings → Pages → Build and deployment**에서 **Source**를 **GitHub Actions**로 선택합니다.
+2. `.github/workflows/deploy-pages.yml`을 포함해 `master` 브랜치에 푸시합니다. 워크플로가 정적 사이트 파일을 배포합니다.
+3. 저장소의 **Actions → Deploy UX Interaction Lab**에서 실행 결과를 확인합니다. 먼저 푸시한 경우에는 Source를 바꾼 후 **Run workflow**에서 `master`를 선택해 수동 실행할 수 있습니다.
 4. 배포 후 홈은 `https://USERNAME.github.io/frontend-ux-lab/`에서, 첫 실습은 `https://USERNAME.github.io/frontend-ux-lab/examples/01-squash-stretch/`에서 확인할 수 있습니다. 다른 실습도 같은 방식으로 각 폴더 주소를 블로그에 연결합니다.
 
 [GitHub Pages 공식 배포 안내](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
